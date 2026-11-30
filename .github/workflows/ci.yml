@@ -6,6 +6,11 @@ name: CI
 # ワークフローを実行するタイミング
 on:
   push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
 
 jobs:
   # コード品質チェックとビルドを行うジョブ
